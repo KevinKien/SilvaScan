@@ -1,0 +1,10 @@
+admin
+robots.txt
+.git-rewrite
+.git/HEAD
+.git/config
+.git/index
+.git/logs/
+cpadmin
+cpanel
+cpanel_file

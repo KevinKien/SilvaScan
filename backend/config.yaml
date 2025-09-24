@@ -1,0 +1,38 @@
+server:
+  port: "8089"
+  read_timeout: 15s
+  write_timeout: 15s
+  allowed_origins:
+    - "http://173.212.216.103:8080"
+    - "https://uat-silvascan.kevinkkien.me"
+    - "*"
+
+database:
+  host: "localhost"
+  port: "3306"
+  user: "asm"
+  password: "Km@12345"
+  name: "asm1"
+
+redis:
+  host: "localhost"
+  port: "6379"
+  password: ""
+  db: 0
+
+jwt:
+  secretkey: "ahihihihihihia12123231312l3"
+  tokenduration: "24h"
+
+APIKey:
+  APIKey: "123456"
+
+workflow:
+  filedirectory: "workflows"
+
+activities:
+  scan_subdomain: http://127.0.0.1:8081/api/v1/run
+  scan_port: http://127.0.0.1:8082/api/v1/run
+  scan_dirsearch: http://127.0.0.1:8083/api/v1/run
+  scan_fingerprint: http://127.0.0.1:8084/api/v1/run
+  scan_nuclei: http://127.0.0.1:8085/api/v1/run

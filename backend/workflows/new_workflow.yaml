@@ -1,0 +1,13 @@
+steps:
+  - id: step_1
+    name: Scan Subdomain
+    type: activity
+    activity_name: scan_subdomain
+  - id: step_2
+    name: Scan Port
+    type: child_workflow
+    child_workflow_name: scan_port_workflow
+  - id: step_3
+    name: Dirsearch
+    type: child_workflow
+    child_workflow_name: dirsearch_workflow

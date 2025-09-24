@@ -1,0 +1,9 @@
+db_user: asm
+db_password: Km@12345
+db_name: asm
+db_host: localhost
+db_port: 3306
+callback_url: http://127.0.0.1:8089/api/v1/workflows/ping
+max_threads: 10
+server_port: ":8084"
+api_key: "123456"
